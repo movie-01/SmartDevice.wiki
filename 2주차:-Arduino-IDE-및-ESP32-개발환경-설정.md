@@ -59,8 +59,8 @@
 ## 🔧 **ESP32 개발환경 설정하기**   
    - ESP32 보드를 설정하고, IDE에 보드 추가
 
-<img src=https://github.com/user-attachments/assets/df8c4be6-be08-40fa-ae14-10f175b91efe width="440" height="200"/>
-<img src=https://github.com/user-attachments/assets/f302f7f3-1fd7-4d9d-a1b6-20a172f75b1d width="440" height="200"/>
+<img src=https://github.com/user-attachments/assets/df8c4be6-be08-40fa-ae14-10f175b91efe width="100%" height="200"/>
+<img src=https://github.com/user-attachments/assets/f302f7f3-1fd7-4d9d-a1b6-20a172f75b1d width="100%" height="200"/>
 
 
 ***
