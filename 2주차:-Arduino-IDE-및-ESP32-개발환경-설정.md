@@ -62,6 +62,7 @@
 > 1. 파일 > 환경 설정
 > 2. 추가적인 보드 매니저 URL
 > 3. "https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json" 입력
+> 4. "확인" 클릭
 <img src=https://github.com/user-attachments/assets/df8c4be6-be08-40fa-ae14-10f175b91efe width="100%" height="500"/>
 
 > 1. 사이드 탭에서 보드 매니저 선택
@@ -74,6 +75,7 @@
 > 2. "보드 및 포트를 선택하세요." 클릭
 > 3. 'doit' 입력
 > 4. DOIT ESP32 DEVKIT V1 선택 및 장치관리자에서 CP210x포트 찾기
+> 5. "확인" 클릭
 <img src=https://github.com/user-attachments/assets/58dda88a-065e-4af6-afb2-be6d0221a184 width="100%" height="500"/>
 
 
