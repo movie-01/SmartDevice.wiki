@@ -70,9 +70,10 @@
 <img src=https://github.com/user-attachments/assets/f302f7f3-1fd7-4d9d-a1b6-20a172f75b1d width="100%" height="500"/>
 
 
-> 1. 상단 툴바에서 보드 및 포트 선택
-> 2. 'DOIT ESP32 DEVKIT V1'을 선택
-> 3. 장치관리자에서 CP210x포트 찾기
+> 1. "보드 선택" 클릭
+> 2. "보드 및 포트를 선택하세요." 클릭
+> 3. 'doit' 입력
+> 4. DOIT ESP32 DEVKIT V1 선택 및 장치관리자에서 CP210x포트 찾기
 <img src=https://github.com/user-attachments/assets/58dda88a-065e-4af6-afb2-be6d0221a184 width="100%" height="500"/>
 
 
