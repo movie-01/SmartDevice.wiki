@@ -6,6 +6,7 @@
 * IoT(Internet of Things)
 * 스마트디바이스
 * 스마트디바이스의 처리 장치
+* ESP32 기반 개발 보드
 * IoT 및 스마트디바이스 관련 직업
 * IoT 직무를 위한 필요한 기술 스택
 
@@ -83,6 +84,32 @@
 * 마이크로컨트롤러는 작은 임베디드 시스템에서 사용
 * SoC는 여러 기능을 하나의 칩에 통합한 시스템
 * AP는 주로 모바일 기기에서 애플리케이션을 처리하는 프로세서
+
+***
+
+## 🔲ESP32 기반 개발 보드
+### 1. ESP32 SoC (System on Chip)
+* 설명: ESP32 칩 자체로, Wi-Fi 및 Bluetooth 기능을 갖춘 고성능 마이크로컨트롤러.
+* 특징: 듀얼 코어, 저전력 설계, 다양한 인터페이스 지원(UART, SPI, I2C 등).
+* 예시: ESP32-D0WDQ6, ESP32-S0WD.
+
+![image](https://github.com/user-attachments/assets/034117dd-2eb1-4126-b3cb-cc800dca2209)
+
+### 2. ESP32 모듈
+* 설명: ESP32 SoC에 플래시 메모리, 안테나 등을 포함한 통합 모듈.
+* 특징: 보드 설계가 간편하고, 인증된 RF 성능 제공.
+* 예시: ESP-WROOM-32, ESP32-CAM.
+
+![image](https://github.com/user-attachments/assets/c16eda94-35ac-4ffc-82e5-defd4822b74c)
+
+
+### 3. ESP32 개발 보드
+* 설명: ESP32 모듈을 기반으로 USB 인터페이스, 전원 관리 등을 추가한 완성형 보드.
+* 특징: 프로토타이핑이 쉬우며, 개발환경(Arduino, ESP-IDF) 지원.
+* 예시: ESP32 DevKit V1, ESP32-WROVER-KIT.
+
+![image](https://github.com/user-attachments/assets/9c845758-1556-4f43-ad19-8b30b3e26293)
+
 
 ***
 
