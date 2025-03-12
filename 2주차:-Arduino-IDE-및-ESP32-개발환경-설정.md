@@ -75,6 +75,28 @@
 <img src=https://github.com/user-attachments/assets/f302f7f3-1fd7-4d9d-a1b6-20a172f75b1d width="100%" height="500"/>
 
 ***
+> 1. https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads << URL 클릭 후, DOWNLOADS 클릭
+> 2. "CP210x Universal Windows Driver" 클릭해서 다운로드
+![image](https://github.com/user-attachments/assets/ea66e545-9892-43f8-a0eb-fb1a46b8cd61)
+
+***
+
+> 1. 단축키 "Win + X" 입력 후, 장치 관리자 클릭
+> 2. 포트 항목 찾기 및 왼쪽 ">" 클릭
+> 3. "드라이버 업데이트" 클릭
+![image](https://github.com/user-attachments/assets/44d34d66-b583-4a70-8ff6-daab47a5ca1c)
+
+***
+
+> 1. "내 컴퓨터에서 드라이버 찾아보기" 클릭
+> 2. "찾아보기" 클릭
+> 3. "CP210x_Universal_Windows_Driver" 클릭
+> 4. "확인" 클릭
+> 5. "다음" 클릭
+![image](https://github.com/user-attachments/assets/634e4afd-9b58-4240-9e5a-1d4e30906b49)
+
+
+***
 
 > 1. "보드 선택" 클릭
 > 2. "보드 및 포트를 선택하세요." 클릭
@@ -85,10 +107,8 @@
 
 ***
 
-> 1. 단축키 "Win + X" 입력 후, 장치 관리자 클릭
-> 2. 포트 항목 찾기 및 왼쪽 ">" 클릭
-> 3. "드라이버 업데이트" 클릭
-![image](https://github.com/user-attachments/assets/44d34d66-b583-4a70-8ff6-daab47a5ca1c)
+
+
 
 
 ## 🖲️ **ESP32 기본 예제 실행 - Blink 프로그램**   
