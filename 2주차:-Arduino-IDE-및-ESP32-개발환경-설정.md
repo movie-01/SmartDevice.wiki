@@ -125,19 +125,19 @@ https://github.com/user-attachments/assets/281ff20b-b89a-40a2-871b-8c92a04567e6
    - 코드 내 동작 원리와 함수 분석 (digitalWrite, delay 등)
 
 > 
-<img src=https://github.com/user-attachments/assets/53a2cad6-2215-401b-bfc2-248a0313e091 width="500" height="400"/>
+<img src=https://github.com/user-attachments/assets/53a2cad6-2215-401b-bfc2-248a0313e091 width="500" height="500"/>
 
 
 ```ruby
-void setup() {                     // 이름 그대로 실행 시에 한 번 실행되는 코드다.
-  pinMode(LED_BUILTIN, OUTPUT);    // pinMode 함수를 선언한 것이다.
+void setup() {                     # 이름 그대로 실행 시에 한 번 실행되는 코드다.
+  pinMode(LED_BUILTIN, OUTPUT);    # pinMode 함수를 선언한 것이다.
 }
 
-void loop() {                      // 무한반복되는 코드다.
-  digitalWrite(LED_BUILTIN, HIGH); // LED 켜기
-  delay(1000);                     // 1000ms(= 1초) 기다리기
-  digitalWrite(LED_BUILTIN, LOW);  // LED 끄기
-  delay(1000);                     // 1000ms(= 1초) 기다리기
+void loop() {                      # 무한반복되는 코드다.
+  digitalWrite(LED_BUILTIN, HIGH); # LED 켜기
+  delay(1000);                     # 1000ms(= 1초) 기다리기
+  digitalWrite(LED_BUILTIN, LOW);  # LED 끄기
+  delay(1000);                     # 1000ms(= 1초) 기다리기
 }
 ```
 
@@ -145,10 +145,37 @@ void loop() {                      // 무한반복되는 코드다.
 
 ## ⏱️ **추가 실습 - LED 점멸 속도 조절**   
    - `delay()` 값 변경으로 점멸 속도 조정
+🔹 실습 방법
+* 기존 Blink 코드에서 delay(1000); 값을 delay(500);으로 변경
+* 업로드 후 LED 점멸 속도가 빨라지는지 확인
+* delay(2000);으로 변경하여 점멸 속도가 느려지는지 확인
+🔹 실습 코드 예시
+
+```ruby
+void setup() {                     # 이름 그대로 실행 시에 한 번 실행되는 코드다.
+  pinMode(LED_BUILTIN, OUTPUT);    # pinMode 함수를 선언한 것이다.
+}
+
+void loop() {                      # 무한반복되는 코드다.
+  digitalWrite(LED_BUILTIN, HIGH); # LED 켜기
+  delay(500);                      # 500ms(= 0.5) 기다리기
+  digitalWrite(LED_BUILTIN, LOW);  # LED 끄기
+  delay(2000);                     # 2000ms(= 2초) 기다리기
+}
+```
 
 ***
 
 ## 📚 **학습 정리**
    - 실습 내용 요약 및 이해한 개념 정리
+
+| 학습 내용 | 요약 |
+| --- | --- |
+| `Arduino IDE 2.0 소개` | 코드 작성 및 실행을 위한 소프트웨어 도구 |
+| `개발환경 세팅` | Arduino IDE 설치: 공식 웹사이트에서 IDE 다운로드 후 설치 |
+| `ESP32 개발환경 설정` | ESP32 보드를 설정하고, IDE에 보드 추가 |
+| `ESP32 기본 예제 실행` | LED가 깜빡이는 기본 예제 코드 실행|
+| `Blink 예제 코드 분석` | 코드 내 동작 원리와 함수 분석 (digitalWrite, delay 등) |
+| `LED 점멸 속도 조절` | delay() 값 변경으로 점멸 속도 조정 |
 
 ***
