@@ -50,6 +50,8 @@
 <img src=https://github.com/user-attachments/assets/536bad08-67da-45ae-bbfc-2da0224837d8 width="440" height="200"/>
 <img src=https://github.com/user-attachments/assets/0bf06be3-4a97-4b5d-afbc-2432f483ca2e width="440" height="200"/>
 
+***
+
 > 설치 중에는 따로 설정할 내용 없이 다음 버튼 계속 클릭하면 된다.
 
 <img src=https://github.com/user-attachments/assets/f2c2ec60-aaaa-41a4-a9b7-fda8efd120a6 width="100%" height="400"/>
@@ -65,11 +67,14 @@
 > 4. "확인" 클릭
 <img src=https://github.com/user-attachments/assets/df8c4be6-be08-40fa-ae14-10f175b91efe width="100%" height="500"/>
 
+***
+
 > 1. 사이드 탭에서 보드 매니저 선택
 > 2. "esp32" 검색
 > 3. 설치
 <img src=https://github.com/user-attachments/assets/f302f7f3-1fd7-4d9d-a1b6-20a172f75b1d width="100%" height="500"/>
 
+***
 
 > 1. "보드 선택" 클릭
 > 2. "보드 및 포트를 선택하세요." 클릭
