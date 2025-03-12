@@ -1,4 +1,4 @@
-# 2주차: Arduino IDE 및 ESP32 개발환경 설정
+# 2주차 - Arduino IDE 및 ESP32 개발환경 설정
 
 ## 📋개요
 * Arduino IDE 2.0 소개(IDE란?, Arduino IDE란?, Arduino IDE 2.0의 특징)
@@ -14,6 +14,7 @@
 ## 💻 Arduino IDE 2.0 소개
 ### ✅IDE란?
 > 코드를 작성하고 실행할 수 있도록 도와주는 소프트웨어 도구이다. 개발자가 효율적으로 프로그램을 만들 수 있도록 다양한 기능을 제공한다.
+> https://github.com/movie-01/SmartDevice/wiki/2%EC%A3%BC%EC%B0%A8-%EC%B0%B8%EA%B3%A0-%E2%80%90-%ED%86%B5%ED%95%A9%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD(IDE)
 
 ### ✅Arduino IDE란?
 > Arduino 보드를 프로그래밍할 수 있는 개발 환경이다. 기본적인 코드 작성부터 업로드까지 간편하게 수행할 수 있으며, 다양한 보드를 지원한다.
