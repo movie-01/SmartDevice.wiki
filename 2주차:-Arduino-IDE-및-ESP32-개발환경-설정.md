@@ -81,10 +81,15 @@
 > 3. 'doit' 입력
 > 4. DOIT ESP32 DEVKIT V1 선택 및 장치관리자에서 CP210x포트 찾기
 > 5. "확인" 클릭
-<img src=https://github.com/user-attachments/assets/58dda88a-065e-4af6-afb2-be6d0221a184 width="100%" height="500"/>
-
+<img src=https://github.com/user-attachments/assets/768ea30f-ad12-432c-89cd-3105a951edb0 width="100%" height="500"/>
 
 ***
+
+> 1. 단축키 "Win + X" 입력 후, 장치 관리자 클릭
+> 2. 포트 항목 찾기 및 왼쪽 ">" 클릭
+> 3. "드라이버 업데이트" 클릭
+![image](https://github.com/user-attachments/assets/44d34d66-b583-4a70-8ff6-daab47a5ca1c)
+
 
 ## 🖲️ **ESP32 기본 예제 실행 - Blink 프로그램**   
    - LED가 깜빡이는 기본 예제 코드 실행
