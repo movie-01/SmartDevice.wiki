@@ -12,31 +12,19 @@
 ***
 
 ## 💻 Arduino IDE 2.0 소개
-   - **IDE란?**: 코드 작성 및 실행을 위한 소프트웨어 도구  
-   - **Arduino IDE란?**: Arduino 보드와 연동하여 프로그래밍할 수 있는 환경  
-   - **Arduino IDE 2.0의 특징**: 향상된 사용자 인터페이스, 빠른 코드 작성, 디버깅 기능
+### ✅IDE란?
+코드 작성 및 실행을 위한 소프트웨어 도구
+자세한 내용은 다음 URL 참고 
 
-***
+### ✅Arduino IDE란?
+> Arduino 보드와 연동하여 프로그래밍할 수 있는 환경
+> 다양한 보드 지원 및 간편한 코드 업로드 기능 제공
+> 초보자도 쉽게 사용할 수 있는 직관적인 인터페이스 제공
 
-## ⚙️ **개발환경 세팅하기**   
-   - **Arduino IDE 설치**: 공식 웹사이트에서 IDE 다운로드 후 설치
-구글에 아두이노 다운로드 2주차: Arduino IDE 및 ESP32 개발환경 설정
-
-## 📋개요
-* Arduino IDE 2.0 소개(IDE란?, Arduino IDE란?, Arduino IDE 2.0의 특징)
-* 개발환경 세팅하기(Arduino IDE 설치)
-* ESP32 개발환경 설정하기
-* ESP32 기본 예제 실행 - Blink 프로그램
-* Blink 예제 코드 분석
-* 추가 실습 - LED 점멸 속도 조절
-* 학습 정리
-
-***
-
-## 💻 Arduino IDE 2.0 소개
-   - **IDE란?**: 코드 작성 및 실행을 위한 소프트웨어 도구  
-   - **Arduino IDE란?**: Arduino 보드와 연동하여 프로그래밍할 수 있는 환경  
-   - **Arduino IDE 2.0의 특징**: 향상된 사용자 인터페이스, 빠른 코드 작성, 디버깅 기능
+### ✅Arduino IDE 2.0의 특징
+> 향상된 사용자 인터페이스, 빠른 코드 작성, 디버깅 기능
+> 실시간 오류 감지 및 자동 완성 기능으로 개발 효율성 증가
+> 시리얼 모니터와 플로터 기능이 향상되어 디버깅이 더 편리함
 
 ***
 
@@ -122,7 +110,7 @@ https://github.com/user-attachments/assets/281ff20b-b89a-40a2-871b-8c92a04567e6
 ***
 
 ## 🔍 **Blink 예제 코드 분석**   
-   - 코드 내 동작 원리와 함수 분석 (digitalWrite, delay 등)
+   - 코드 내 동작 원리와 함수 분석
 
 > 
 <img src=https://github.com/user-attachments/assets/53a2cad6-2215-401b-bfc2-248a0313e091 width="500" height="500"/>
@@ -145,10 +133,15 @@ void loop() {                      # 무한반복되는 코드다.
 
 ## ⏱️ **추가 실습 - LED 점멸 속도 조절**   
    - `delay()` 값 변경으로 점멸 속도 조정
+
 🔹 실습 방법
-* 기존 Blink 코드에서 delay(1000); 값을 delay(500);으로 변경
+
+* 기존 Blink 코드에서 delay(1000); 값을 delay(500); 변경
 * 업로드 후 LED 점멸 속도가 빨라지는지 확인
-* delay(2000);으로 변경하여 점멸 속도가 느려지는지 확인
+* delay(2000); 변경하여 점멸 속도가 느려지는지 확인
+
+***
+
 🔹 실습 코드 예시
 
 ```ruby
@@ -156,7 +149,7 @@ void setup() {                     # 이름 그대로 실행 시에 한 번 실�
   pinMode(LED_BUILTIN, OUTPUT);    # pinMode 함수를 선언한 것이다.
 }
 
-void loop() {                      # 무한반복되는 코드다.
+void loop() {                      # 무한 반복되는 코드다.
   digitalWrite(LED_BUILTIN, HIGH); # LED 켜기
   delay(500);                      # 500ms(= 0.5) 기다리기
   digitalWrite(LED_BUILTIN, LOW);  # LED 끄기
@@ -175,7 +168,7 @@ void loop() {                      # 무한반복되는 코드다.
 | `개발환경 세팅` | Arduino IDE 설치: 공식 웹사이트에서 IDE 다운로드 후 설치 |
 | `ESP32 개발환경 설정` | ESP32 보드를 설정하고, IDE에 보드 추가 |
 | `ESP32 기본 예제 실행` | LED가 깜빡이는 기본 예제 코드 실행|
-| `Blink 예제 코드 분석` | 코드 내 동작 원리와 함수 분석 (digitalWrite, delay 등) |
+| `Blink 예제 코드 분석` | 코드 내 동작 원리와 함수 분석 |
 | `LED 점멸 속도 조절` | delay() 값 변경으로 점멸 속도 조정 |
 
 ***
