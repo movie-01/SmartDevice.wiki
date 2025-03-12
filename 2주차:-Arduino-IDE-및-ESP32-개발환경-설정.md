@@ -107,12 +107,18 @@
 
 ***
 
-
-
-
-
 ## 🖲️ **ESP32 기본 예제 실행 - Blink 프로그램**   
    - LED가 깜빡이는 기본 예제 코드 실행
+> 1. "파일" 클릭
+> 2. "예제" 클릭
+> 3. "01.Basics" 클릭
+> 4. "Blink" 클릭
+> 5. "DOIT ESP32 DEVKIT V1" 클릭
+> 6. 실행
+<img src=https://github.com/user-attachments/assets/989b2830-7afe-4196-8b11-0aeef825f477 width="440" height="400"/>
+
+<img src=https://github.com/user-attachments/assets/281ff20b-b89a-40a2-871b-8c92a04567e6 width="440" height="400"/>
+
 
 ***
 
