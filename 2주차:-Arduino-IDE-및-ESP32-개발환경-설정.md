@@ -20,6 +20,42 @@
 
 ## ⚙️ **개발환경 세팅하기**   
    - **Arduino IDE 설치**: 공식 웹사이트에서 IDE 다운로드 후 설치
+구글에 아두이노 다운로드 2주차: Arduino IDE 및 ESP32 개발환경 설정
+
+## 📋개요
+* Arduino IDE 2.0 소개(IDE란?, Arduino IDE란?, Arduino IDE 2.0의 특징)
+* 개발환경 세팅하기(Arduino IDE 설치)
+* ESP32 개발환경 설정하기
+* ESP32 기본 예제 실행 - Blink 프로그램
+* Blink 예제 코드 분석
+* 추가 실습 - LED 점멸 속도 조절
+* 학습 정리
+
+***
+
+## 💻 Arduino IDE 2.0 소개
+   - **IDE란?**: 코드 작성 및 실행을 위한 소프트웨어 도구  
+   - **Arduino IDE란?**: Arduino 보드와 연동하여 프로그래밍할 수 있는 환경  
+   - **Arduino IDE 2.0의 특징**: 향상된 사용자 인터페이스, 빠른 코드 작성, 디버깅 기능
+
+***
+
+## ⚙️ **개발환경 세팅하기**   
+   - **Arduino IDE 설치**: 공식 웹사이트에서 IDE 다운로드 후 설치
+* 구글 검색창에 "아두이노 다운로드"를 검색하거나
+* https://www.arduino.cc/en/software << URL 통해 홈페이지 들어가기.
+
+<img src="https://github.com/user-attachments/assets/20a4bea2-0c38-432d-b3b2-80910f3f157e" width="605" height="400"/>
+<img src=https://github.com/user-attachments/assets/04fad5de-b033-48fc-988b-a363b774577c width="605" height="400"/>
+<img src=https://github.com/user-attachments/assets/536bad08-67da-45ae-bbfc-2da0224837d8 width="605" height="400"/>
+<img src=https://github.com/user-attachments/assets/0bf06be3-4a97-4b5d-afbc-2432f483ca2e width="605" height="400"/>
+
+> 설치 중에는 따로 설정할 내용 없이 다음 버튼 계속 클릭하면 된다.
+
+<img src=https://github.com/user-attachments/assets/f2c2ec60-aaaa-41a4-a9b7-fda8efd120a6 width="100%" height="400"/>
+
+
+
 
 ***
 
