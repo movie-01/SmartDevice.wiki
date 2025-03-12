@@ -95,20 +95,28 @@
 ## 🔌ESP32 기반 개발 보드
 > ESP32는 Wi-Fi 및 Bluetooth를 지원하는 SoC(System on Chip)로, 다양한 개발 보드에서 활용된다. 각 개발 보드는 용도와 기능에 따라 차이가 있으며, 프로토타이핑, IoT, 영상 처리 등 다양한 분야에서 사용된다. 대표적인 ESP32 기반 개발 보드로는 **ESP32 DEVKIT V1, NodeMCU-32S, ESP32-WROOM-32, ESP32-CAM** 등이 있으며, 각 보드는 성능, 확장성, 특수 기능 면에서 차별점을 가진다. 아래에서는 주요 ESP32 개발 보드의 특징과 차이를 비교한다.
 
+***
+
 ### 1. **ESP32 DEVKIT V1 🖥️**  
    - **설명:** 가장 널리 사용되는 표준 ESP32 개발 보드.  
    - **특징:** USB-Serial 변환 칩 내장, 다수의 GPIO 핀 제공.  
    - **예시:** 프로토타이핑, IoT 프로젝트.  
+
+***
 
 ### 2. **NodeMCU-32S 🌐**  
    - **설명:** Lua 스크립트 실행이 가능한 ESP32 기반 개발 보드.  
    - **특징:** Wi-Fi 및 Bluetooth 지원, 간편한 개발환경.  
    - **예시:** 스마트 홈, 네트워크 기반 프로젝트.  
 
+***
+
 ### 3. **ESP32-WROOM-32 🔲📡**  
    - **설명:** ESP32 SoC를 내장한 무선 통신 모듈.  
    - **특징:** 소형 디자인, 인증된 RF 성능, 외부 보드에 장착 가능.  
    - **예시:** IoT 기기, 임베디드 시스템.  
+
+***
 
 ### 4. **ESP32-CAM 📷🎥**  
    - **설명:** 카메라 모듈이 포함된 영상 처리용 ESP32 보드.  
@@ -120,12 +128,16 @@
 ## 🔲ESP32 SoC, ESP32 모듈, ESP32 개발 보드
 > ESP32는 Espressif Systems에서 개발한 고성능 SoC(System on Chip)로, Wi-Fi 및 Bluetooth 기능을 내장한 마이크로컨트롤러이다. 이를 기반으로 한 ESP32 모듈은 플래시 메모리와 안테나를 통합하여 소형화된 형태로 제공된다. ESP32 개발 보드는 이 모듈을 기반으로 USB 인터페이스, 전원 관리 회로 등을 추가하여 프로토타이핑과 개발을 용이하게 해준다. 각 보드는 용도에 따라 성능과 확장성이 다르며, IoT와 스마트 디바이스 개발에 널리 사용된다.
 
+***
+
 ### 1. ESP32 SoC (System on Chip)
 * 설명: ESP32 칩 자체로, Wi-Fi 및 Bluetooth 기능을 갖춘 고성능 마이크로컨트롤러.
 * 특징: 듀얼 코어, 저전력 설계, 다양한 인터페이스 지원(UART, SPI, I2C 등).
 * 예시: ESP32-D0WDQ6, ESP32-S0WD.
 
 ![image](https://github.com/user-attachments/assets/034117dd-2eb1-4126-b3cb-cc800dca2209)
+
+***
 
 ### 2. ESP32 모듈
 * 설명: ESP32 SoC에 플래시 메모리, 안테나 등을 포함한 통합 모듈.
@@ -134,6 +146,7 @@
 
 ![image](https://github.com/user-attachments/assets/c16eda94-35ac-4ffc-82e5-defd4822b74c)
 
+***
 
 ### 3. ESP32 개발 보드
 * 설명: ESP32 모듈을 기반으로 USB 인터페이스, 전원 관리 등을 추가한 완성형 보드.
@@ -141,7 +154,6 @@
 * 예시: ESP32 DevKit V1, ESP32-WROVER-KIT.
 
 ![image](https://github.com/user-attachments/assets/9c845758-1556-4f43-ad19-8b30b3e26293)
-
 
 ***
 
