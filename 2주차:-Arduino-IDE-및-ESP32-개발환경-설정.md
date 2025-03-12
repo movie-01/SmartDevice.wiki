@@ -45,10 +45,10 @@
 * 구글 검색창에 "아두이노 다운로드"를 검색하거나
 * https://www.arduino.cc/en/software << URL 통해 홈페이지 들어가기.
 
-<img src="https://github.com/user-attachments/assets/20a4bea2-0c38-432d-b3b2-80910f3f157e" width="600" height="400"/>
-<img src=https://github.com/user-attachments/assets/04fad5de-b033-48fc-988b-a363b774577c width="600" height="400"/>
-<img src=https://github.com/user-attachments/assets/536bad08-67da-45ae-bbfc-2da0224837d8 width="600" height="400"/>
-<img src=https://github.com/user-attachments/assets/0bf06be3-4a97-4b5d-afbc-2432f483ca2e width="600" height="400"/>
+<img src="https://github.com/user-attachments/assets/20a4bea2-0c38-432d-b3b2-80910f3f157e" width="400" height="400"/>
+<img src=https://github.com/user-attachments/assets/04fad5de-b033-48fc-988b-a363b774577c width="400" height="400"/>
+<img src=https://github.com/user-attachments/assets/536bad08-67da-45ae-bbfc-2da0224837d8 width="400" height="400"/>
+<img src=https://github.com/user-attachments/assets/0bf06be3-4a97-4b5d-afbc-2432f483ca2e width="400" height="400"/>
 
 > 설치 중에는 따로 설정할 내용 없이 다음 버튼 계속 클릭하면 된다.
 
