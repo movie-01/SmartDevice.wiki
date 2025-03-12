@@ -115,10 +115,9 @@
 > 4. "Blink" 클릭
 > 5. "DOIT ESP32 DEVKIT V1" 클릭
 > 6. 실행
-<img src=https://github.com/user-attachments/assets/989b2830-7afe-4196-8b11-0aeef825f477 width="440" height="400"/>
+<img src=https://github.com/user-attachments/assets/989b2830-7afe-4196-8b11-0aeef825f477 width="600" height="400"/>
 
-<img src=https://github.com/user-attachments/assets/281ff20b-b89a-40a2-871b-8c92a04567e6 width="440" height="400"/>
-
+https://github.com/user-attachments/assets/281ff20b-b89a-40a2-871b-8c92a04567e6
 
 ***
 
