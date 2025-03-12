@@ -59,8 +59,21 @@
 ## 🔧 **ESP32 개발환경 설정하기**   
    - ESP32 보드를 설정하고, IDE에 보드 추가
 
+> 1. 파일 > 환경 설정
+> 2. 추가적인 보드 매니저 URL
+> 3. "https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json" 입력
 <img src=https://github.com/user-attachments/assets/df8c4be6-be08-40fa-ae14-10f175b91efe width="100%" height="500"/>
+
+> 1. 사이드 탭에서 보드 매니저 선택
+> 2. "esp32" 검색
+> 3. 설치
 <img src=https://github.com/user-attachments/assets/f302f7f3-1fd7-4d9d-a1b6-20a172f75b1d width="100%" height="500"/>
+
+
+> 1. 상단 툴바에서 보드 및 포트 선택
+> 2. 'DOIT ESP32 DEVKIT V1'을 선택
+> 3. 장치관리자에서 CP210x포트 찾기
+<img src=https://github.com/user-attachments/assets/58dda88a-065e-4af6-afb2-be6d0221a184 width="100%" height="500"/>
 
 
 ***
