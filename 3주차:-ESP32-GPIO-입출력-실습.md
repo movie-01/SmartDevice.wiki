@@ -3,6 +3,7 @@
 ## 📋개요
 * ESP32 GPIO
 * 옴의 법칙
+* 풀업 저항과 풀다운 저항
 * 디지털 출력 (LED 제어)
 * 디지털 입력 (버튼 제어)
 * 아날로그 출력 (PWM)
@@ -16,7 +17,7 @@
 
 ### 🔌 **ESP32 GPIO (General Purpose Input/Output)**  
 
-> ESP32의 **GPIO(범용 입출력 핀)** 은 다양한 기능을 수행할 수 있는 다목적 핀이다. 입력 또는 출력으로 설정할 수 있으며, PWM, ADC, I2C, SPI, UART 등 여러 기능을 지원한다.  
+> 다양한 기능을 수행할 수 있는 다목적 핀이다. 입력 또는 출력으로 설정할 수 있으며, PWM, ADC, I2C, SPI, UART 등 여러 기능을 지원한다.  
 
 ---
 
@@ -72,6 +73,10 @@ ESP32의 GPIO는 **다양한 입력 및 출력 기능**을 지원하며, 센서 
 * https://github.com/movie-01/SmartDevice/wiki/3%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-:-%EC%98%B4%EC%9D%98-%EB%B2%95%EC%B9%99(Ohm's-Law)
 
 ***
+
+## 풀업 저항과 풀다운 저항
+> 풀업 저항은 신호를 기본적으로 높은 전압(논리 HIGH)으로 유지하기 위해 사용되는 저항이고, 풀다운 저항은 신호를 기본적으로 낮은 전압(논리 LOW)으로 유지하기 위해 사용되는 저항이다.
+* https://github.com/movie-01/SmartDevice/wiki/3%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-%E2%80%90-%ED%92%80%EC%97%85-%EC%A0%80%ED%95%AD(Pull%E2%80%90up-Resistor)%EA%B3%BC-%ED%92%80%EB%8B%A4%EC%9A%B4-%EC%A0%80%ED%95%AD(Pull%E2%80%90down-Resistor)
 
 ## 디지털 출력 (LED 제어)
 
