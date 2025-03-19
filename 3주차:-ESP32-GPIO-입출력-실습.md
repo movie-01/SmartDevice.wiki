@@ -184,8 +184,7 @@ https://github.com/user-attachments/assets/1764c8c4-17ea-4206-8ca7-d912be327062
 * ✅ 버튼 모듈
 * ✅ 점퍼 케이블
 
-![image](https://github.com/user-attachments/assets/e793bb67-becd-4733-9425-1778d7459187)
-
+![image](https://github.com/user-attachments/assets/1116cc60-348c-467d-9139-934c603ef000)
 
 📌 #회로 연결 방법#
 * LED 모듈
@@ -197,8 +196,7 @@ https://github.com/user-attachments/assets/1764c8c4-17ea-4206-8ca7-d912be327062
   * VCC: 3.3V
   * GND: GND
 
-![image](https://github.com/user-attachments/assets/1116cc60-348c-467d-9139-934c603ef000)
-
+![image](https://github.com/user-attachments/assets/e793bb67-becd-4733-9425-1778d7459187)
 
 ```cpp
 #define LED_PIN 4      // LED가 연결된 핀 번호
