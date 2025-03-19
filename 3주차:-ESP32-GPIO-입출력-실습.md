@@ -233,6 +233,8 @@ https://github.com/user-attachments/assets/3e2752f4-3c94-41f3-8300-da1f0d077d9e
 
 ## 추가 학습
 
+> 추가 학습의 목표는 디지털 입력 - 버튼 제어를 변형한 형태로 평상시에는 led등이 빛나고 버튼을 누를 시 꺼지는 실습을 해볼 것이다.
+
 ```cpp
 #define LED_PIN 4
 #define BUTTON_PIN 33
