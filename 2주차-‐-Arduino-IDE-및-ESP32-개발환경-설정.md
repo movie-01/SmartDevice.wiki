@@ -113,16 +113,16 @@ https://github.com/user-attachments/assets/281ff20b-b89a-40a2-871b-8c92a04567e6
 <img src=https://github.com/user-attachments/assets/53a2cad6-2215-401b-bfc2-248a0313e091 width="500" height="500"/>
 
 
-```ruby
-void setup() {                     # 이름 그대로 실행 시에 한 번 실행되는 코드다.
-  pinMode(LED_BUILTIN, OUTPUT);    # pinMode 함수를 선언한 것이다.
+```cpp
+void setup() {                     // 이름 그대로 실행 시에 한 번 실행되는 코드다.
+  pinMode(LED_BUILTIN, OUTPUT);    // pinMode 함수를 선언한 것이다.
 }
 
-void loop() {                      # 무한반복되는 코드다.
-  digitalWrite(LED_BUILTIN, HIGH); # LED 켜기
-  delay(1000);                     # 1000ms(= 1초) 기다리기
-  digitalWrite(LED_BUILTIN, LOW);  # LED 끄기
-  delay(1000);                     # 1000ms(= 1초) 기다리기
+void loop() {                      // 무한반복되는 코드다.
+  digitalWrite(LED_BUILTIN, HIGH); // LED 켜기
+  delay(1000);                     // 1000ms(= 1초) 기다리기
+  digitalWrite(LED_BUILTIN, LOW);  // LED 끄기
+  delay(1000);                     // 1000ms(= 1초) 기다리기
 }
 ```
 
@@ -141,16 +141,16 @@ void loop() {                      # 무한반복되는 코드다.
 
 🔹 실습 코드 예시
 
-```ruby
-void setup() {                     # 이름 그대로 실행 시에 한 번 실행되는 코드다.
-  pinMode(LED_BUILTIN, OUTPUT);    # pinMode 함수를 선언한 것이다.
+```cpp
+void setup() {                     // 이름 그대로 실행 시에 한 번 실행되는 코드다.
+  pinMode(LED_BUILTIN, OUTPUT);    // pinMode 함수를 선언한 것이다.
 }
 
-void loop() {                      # 무한 반복되는 코드다.
-  digitalWrite(LED_BUILTIN, HIGH); # LED 켜기
-  delay(500);                      # 500ms(= 0.5) 기다리기
-  digitalWrite(LED_BUILTIN, LOW);  # LED 끄기
-  delay(2000);                     # 2000ms(= 2초) 기다리기
+void loop() {                      // 무한 반복되는 코드다.
+  digitalWrite(LED_BUILTIN, HIGH); // LED 켜기
+  delay(500);                      // 500ms(= 0.5) 기다리기
+  digitalWrite(LED_BUILTIN, LOW);  // LED 끄기
+  delay(2000);                     // 2000ms(= 2초) 기다리기
 }
 ```
 
