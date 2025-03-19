@@ -79,10 +79,28 @@ ESP32의 GPIO는 **다양한 입력 및 출력 기능**을 지원하며, 센서 
 > 풀업 저항은 신호를 기본적으로 높은 전압(논리 HIGH)으로 유지하기 위해 사용되는 저항이고, 풀다운 저항은 신호를 기본적으로 낮은 전압(논리 LOW)으로 유지하기 위해 사용되는 저항이다.
 * https://github.com/movie-01/SmartDevice/wiki/3%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-%E2%80%90-%ED%92%80%EC%97%85-%EC%A0%80%ED%95%AD(Pull%E2%80%90up-Resistor)%EA%B3%BC-%ED%92%80%EB%8B%A4%EC%9A%B4-%EC%A0%80%ED%95%AD(Pull%E2%80%90down-Resistor)
 
+***
+
 ## 디지털 출력 - LED 제어
+> 디지털 출력은 마이크로컨트롤러의 핀을 HIGH(켜짐) 또는 LOW(꺼짐) 상태로 설정하여 LED와 같은 장치를 제어하는 기능이다. pinMode()를 사용해 출력 모드로 설정하고, digitalWrite()를 이용해 LED를 켜거나 끌 수 있다. 버튼 입력과 조합하면 다양한 방식으로 LED를 제어할 수 있다.
+
+📌 필요한 부품
+* ✅ ESP32 보드
+* ✅ LED 모듈
+* ✅ 점퍼 케이블
+
 ![image](https://github.com/user-attachments/assets/23ec0144-429c-4539-ae05-f861cf530a5d)
 
+📌 회로 연결 방법
+* LED 모듈
+  * S: D4
+  * VCC: 3.3V
+  * GND: GND
+
 ![image](https://github.com/user-attachments/assets/90a262d2-6ccb-44fd-9e7d-d3555945d375)
+
+> 디지털 출력 코드는 다음과 같이 작성하면 된다.
+
 ```cpp
 #define LED_PIN 4
 
@@ -98,6 +116,7 @@ void loop() {
 }
 ```
 
+> 디지털 출력 코드를 실행한 영상이다.
 
 https://github.com/user-attachments/assets/70afed8f-4453-4132-883b-ee133d5ab240
 
@@ -105,7 +124,26 @@ https://github.com/user-attachments/assets/70afed8f-4453-4132-883b-ee133d5ab240
 ***
 
 ## 아날로그 출력(PWM) – LED 밝기 조절
+
+> 아날로그 출력(PWM, Pulse Width Modulation)은 디지털 신호를 빠르게 변조하여 아날로그처럼 동작하도록 만드는 기술이다. 마이크로컨트롤러에서 analogWrite() 함수를 사용하면 LED의 밝기를 조절할 수 있다. 0부터 255까지의 값을 입력하여 밝기를 점진적으로 변화시키거나, 주기적인 패턴으로 LED를 점멸시킬 수 있다. 이를 활용하면 부드러운 조명 효과나 모터 속도 조절과 같은 다양한 응용이 가능하다.
+
+📌 필요한 부품
+* ✅ ESP32 보드
+* ✅ LED 모듈
+* ✅ 점퍼 케이블
+
+![image](https://github.com/user-attachments/assets/23ec0144-429c-4539-ae05-f861cf530a5d)
+
+📌 회로 연결 방법
+* LED 모듈
+  * S: D4
+  * VCC: 3.3V
+  * GND: GND
+
 ![image](https://github.com/user-attachments/assets/5690274d-40b8-4bc2-9ef6-e6e1042fbcdb)
+
+> 아날로그 출력 코드는 다음과 같이 작성하면 된다.
+
 ```cpp
 #define LED_PIN 4  // LED가 연결된 핀 번호
 
@@ -129,6 +167,7 @@ void loop() {
 
 ```
 
+> 아날로그 출력 코드를 실행한 영상이다.
 
 https://github.com/user-attachments/assets/1764c8c4-17ea-4206-8ca7-d912be327062
 
@@ -136,7 +175,31 @@ https://github.com/user-attachments/assets/1764c8c4-17ea-4206-8ca7-d912be327062
 ***
 
 ## 디지털 입력 - 버튼 제어
+
+> 디지털 입력은 버튼과 같은 장치의 상태를 감지하는 기능이다. 마이크로컨트롤러에서 pinMode()를 사용해 버튼이 연결된 핀을 입력 모드로 설정하고, digitalRead()를 이용해 버튼이 눌렸는지 확인할 수 있다. 버튼이 눌리면 특정 동작을 수행하도록 프로그래밍할 수 있으며, 풀업 또는 풀다운 저항을 활용하면 안정적인 입력 처리가 가능하다.
+
+📌 필요한 부품
+* ✅ ESP32 보드
+* ✅ LED 모듈
+* ✅ 버튼 모듈
+* ✅ 점퍼 케이블
+
+![image](https://github.com/user-attachments/assets/e793bb67-becd-4733-9425-1778d7459187)
+
+
+📌 #회로 연결 방법#
+* LED 모듈
+  * S: D4
+  * VCC: 3.3V
+  * GND: GND
+* 버튼 모듈
+  * S: D33
+  * VCC: 3.3V
+  * GND: GND
+
 ![image](https://github.com/user-attachments/assets/1116cc60-348c-467d-9139-934c603ef000)
+
+
 ```cpp
 #define LED_PIN 4      // LED가 연결된 핀 번호
 #define BUTTON_PIN 33  // 버튼이 연결된 핀 번호
