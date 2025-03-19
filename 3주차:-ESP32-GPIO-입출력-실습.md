@@ -70,7 +70,7 @@ ESP32의 GPIO는 **다양한 입력 및 출력 기능**을 지원하며, 센서 
 
 ## 옴의 법칙
 > 옴의 법칙(Ohm’s Law)은 전기의 기본 원리 중 하나로, 전압(Voltage), 전류(Current), 저항(Resistance) 사이의 관계를 나타내는 법칙이다.
-* https://github.com/movie-01/SmartDevice.wiki.git
+* https://github.com/movie-01/SmartDevice/wiki/3%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-%E2%80%90-%EC%98%B4%EC%9D%98-%EB%B2%95%EC%B9%99(Ohm's-Law)
 
 ***
 
