@@ -12,7 +12,7 @@
 
 ***
 
-## 🔌 ESP32 GPIO
+## ESP32 GPIO
 
 ### 🔌 **ESP32 GPIO (General Purpose Input/Output)**  
 
