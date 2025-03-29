@@ -1,4 +1,4 @@
-# 3주차 - ESP32 GPIO 입출력 실습
+# 3주차 - ESP32 GPIO 입출력 실습 1
 
 ## 📋개요
 * ESP32 GPIO
