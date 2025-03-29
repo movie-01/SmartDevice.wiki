@@ -151,6 +151,8 @@ https://github.com/user-attachments/assets/1764c8c4-17ea-4206-8ca7-d912be327062
 ***
 
 ## 코드 작성
+> 코드 작성 시 해당 매니저의 버전이 3.X.X 이상일 경우 ledcSetup, ledcAttachPin에서 에러가 발생한다.
+> 해결책은 2.X.X로 다운그레이드 하거나 코드를 ledcAttach로 변경하면 된다.
 ```cpp
 const int potPin = 34;  // 가변 저항(Potentiometer)이 연결된 아날로그 핀
 const int ledPin = 4;   // LED가 연결된 핀 번호
