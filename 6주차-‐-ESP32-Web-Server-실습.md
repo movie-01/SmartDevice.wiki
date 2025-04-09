@@ -19,7 +19,7 @@ https://github.com/movie-01/SmartDevice/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3
 
 ***
 
-## 웹서버
+## 🌐 웹서버
 > 웹서버는 **클라이언트(브라우저 등)**로부터의 요청을 받아, 웹페이지나 데이터 등을 응답해주는 소프트웨어 또는 시스템을 말한다. 일반적으로 HTTP 또는 HTTPS 프로토콜을 사용하며, 웹 개발과 IoT 시스템에서 핵심적인 역할을 수행한다.
 
 https://github.com/movie-01/SmartDevice/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3%A0-%E2%80%90-%EC%9B%B9%EC%84%9C%EB%B2%84
