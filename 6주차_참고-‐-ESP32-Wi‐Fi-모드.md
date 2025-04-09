@@ -60,11 +60,6 @@ WiFi.softAP("ESP32_AP", "12345678");
 
 ---
 
-
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>좋아, STA 모드와 AP 모드를 한눈에 비교할 수 있도록 표 형식으로 깔끔하게 정리해줄게. 이건 GitHub 위키나 README에 넣기 딱 좋은 형식이야.</p>
-<hr>
 <h2>📊 STA 모드 vs AP 모드 비교</h2>
 
 항목 | STA 모드 (Station Mode) | AP 모드 (Access Point Mode)
@@ -92,8 +87,6 @@ WiFi.softAP("ESP32_AP", "12345678");
 <p>상황에 따라 적절한 모드를 선택하거나, 필요하다면 <strong>AP+STA 동시 모드</strong>로 설정할 수도 있음.</p>
 </li>
 </ul>
-<hr>
-<p>이 비교표를 활용하면 Wi-Fi 구성에 대한 이해도가 더 높아질 거야. 필요하면 이미지나 네트워크 구조도 같이 넣어서 더 시각적으로 만들 수 있어. 원해?</p></body></html><!--EndFragment-->
 </body>
 </html>
 
