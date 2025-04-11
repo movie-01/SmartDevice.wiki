@@ -223,13 +223,13 @@ void loop() {
 
 > 원인은 ESP32가 웹 브라우저에 HTML 보낼 때 문자 인코딩을 UTF-8로 지정하지 않으면 브라우저는 기본값(예: EUC-KR, ISO-8859-1 등)으로 해석해서 한글이 다 깨져서 보인다.
 
-* ✅ Content-Type에 "charset=UTF-8" 추가해주고 HTML <head> 안에 다음 코드를 입력하면 된다.
+✅ Content-Type에 "charset=UTF-8" 추가해주고 HTML <head> 안에 다음 코드를 입력하면 된다.
 
 ```cpp
 <meta charset="UTF-8">
 ```
 
-🔧다음 코드는 수정된 부분이다.
+🔧 다음 코드는 수정된 부분이다.
 
 ```cpp
 client.println("HTTP/1.1 200 OK");
