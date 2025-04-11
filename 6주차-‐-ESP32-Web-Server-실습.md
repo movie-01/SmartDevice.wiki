@@ -90,11 +90,12 @@ void loop() {
 
 ***
 
-* 🔧 도구 > 보드, 도구 > 포트를 다음 사진과 같이 설정한다.
+🔧 도구 > 보드, 도구 > 포트를 다음 사진과 같이 설정한다.
 
 ![image](https://github.com/user-attachments/assets/ff342db7-ef25-422c-8b98-1bc637983e0f)
 
-* 🔧 도구 > 시리얼 모니터의 속도를 소스코드에 맞춰서 "115200" 설정해야 원하는 값을 얻을 수 있다.
+
+🔧 도구 > 시리얼 모니터의 속도를 소스코드에 맞춰서 "115200" 설정해야 원하는 값을 얻을 수 있다.
 
 ![image](https://github.com/user-attachments/assets/67759c55-2662-439b-b206-67b49f71a661)
 
@@ -105,7 +106,7 @@ void loop() {
 
 ![image](https://github.com/user-attachments/assets/a399ae4b-e69e-4f12-b98e-8e75baeabb93)
 
-* 🔧 ESP32와 브라우저(PC 또는 휴대폰)가 같은 Wi-Fi에 연결되어 있어야 한다.
+🔧 ESP32와 브라우저(PC 또는 휴대폰)가 같은 Wi-Fi에 연결되어 있어야 한다.
 
 ### 예시 상황:
 * ESP32는 thismovie라는 핫스팟에 연결됨
@@ -216,17 +217,19 @@ void loop() {
 ***
 
 ### ❌ 한글이 깨지는 현상
-* 위의 코드를 입력하면 한글이 깨지는 현상이 나타난다.
+* 이전 코드를 입력하면 한글이 깨지는 현상이 나타난다.
+
 ![image](https://github.com/user-attachments/assets/8ac820cb-4d57-4d11-850f-2a853a7b3867)
 
-* 원인은 ESP32가 웹 브라우저에 HTML 보낼 때 문자 인코딩을 UTF-8로 지정하지 않으면 브라우저는 기본값(예: EUC-KR, ISO-8859-1 등)으로 해석해서 한글이 다 깨져서 보인다.
+> 원인은 ESP32가 웹 브라우저에 HTML 보낼 때 문자 인코딩을 UTF-8로 지정하지 않으면 브라우저는 기본값(예: EUC-KR, ISO-8859-1 등)으로 해석해서 한글이 다 깨져서 보인다.
 
 * ✅ Content-Type에 "charset=UTF-8" 추가해주고 HTML <head> 안에 다음 코드를 입력하면 된다.
+
 ```cpp
 <meta charset="UTF-8">
 ```
 
-* 🔧다음 코드는 수정된 부분이다.
+🔧다음 코드는 수정된 부분이다.
 
 ```cpp
 client.println("HTTP/1.1 200 OK");
