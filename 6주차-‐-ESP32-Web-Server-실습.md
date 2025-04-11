@@ -81,3 +81,42 @@ void loop() {
 * 이 구조를 확장하면 HTML 페이지나 JSON 응답, REST API 등을 구현할 수 있다.
 
 ***
+
+### ❌ 출력을 이상한 문자로 되받을 경우
+* 소스 코드의 값과 아두이노의 설정 값이 다를 경우 이와 같은 결과를 출력한다.
+
+![image](https://github.com/user-attachments/assets/fb6dcb08-d1c8-4380-ac01-4ef4a4f30567)
+
+***
+
+* ✅ 도구 > 보드, 도구 > 포트를 다음 사진과 같이 설정한다.
+
+![image](https://github.com/user-attachments/assets/ff342db7-ef25-422c-8b98-1bc637983e0f)
+
+* ✅ 도구 > 시리얼 모니터의 속도를 소스코드에 맞춰서 "115200" 설정해야 원하는 값을 얻을 수 있다.
+
+![image](https://github.com/user-attachments/assets/67759c55-2662-439b-b206-67b49f71a661)
+
+
+***
+### ❌ IP값을 접속 실패 시 방법
+* 사진과 같이 IP값을 똑같이 입력해도 계속 접속 실패가 나타날 수 있다.
+
+![image](https://github.com/user-attachments/assets/a399ae4b-e69e-4f12-b98e-8e75baeabb93)
+
+* ✅ 1. ESP32와 브라우저(PC 또는 휴대폰)가 같은 Wi-Fi에 연결되어 있어야 한다.
+
+### 예시 상황:
+* ESP32는 thismovie라는 핫스팟에 연결됨
+* 그런데 PC는 집 와이파이에 연결되어 있음
+-> 이러면 IP 주소가 다르기 때문에 통신 안 됨
+
+### 🔍 해결 방법:
+* PC나 휴대폰도 thismovie에 연결되어 있어야 함
+* ESP32와 같은 네트워크(같은 공유기, 같은 핫스팟) 에 있어야 접속 가능
+
+***
+
+✅ 정상적으로 출력이 되는 모습이다.
+
+![image](https://github.com/user-attachments/assets/4abe979d-22a1-4100-ad1f-72914d043d6b)
