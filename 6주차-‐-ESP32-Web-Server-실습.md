@@ -33,7 +33,7 @@ https://github.com/movie-01/SmartDevice/wiki/6%EC%A3%BC%EC%B0%A8_%EC%B0%B8%EA%B3
 ```cpp
 #include <WiFi.h> // ESP32 Wi-Fi 기능을 사용하기 위한 라이브러리 포함
 
-// 접속할 Wi-Fi 네트워크의 SSID와 비밀번호
+// 접속할 Wi-Fi 네트워크의 SSID(이름)와 비밀번호
 const char* ssid = "YourSSID";
 const char* password = "YourPassword";
 
