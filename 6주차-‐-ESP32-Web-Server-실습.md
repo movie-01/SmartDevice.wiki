@@ -5,7 +5,8 @@
 ## 개요
 * ESP32 Wi‐Fi 모드
 * 웹서버
-* 웹서버 구축 실습 코드
+* 웹서버 구축 실습
+* LED 제어 웹 서버 실습
 
 ***
 
@@ -89,11 +90,11 @@ void loop() {
 
 ***
 
-* ✅ 도구 > 보드, 도구 > 포트를 다음 사진과 같이 설정한다.
+* 🔧 도구 > 보드, 도구 > 포트를 다음 사진과 같이 설정한다.
 
 ![image](https://github.com/user-attachments/assets/ff342db7-ef25-422c-8b98-1bc637983e0f)
 
-* ✅ 도구 > 시리얼 모니터의 속도를 소스코드에 맞춰서 "115200" 설정해야 원하는 값을 얻을 수 있다.
+* 🔧 도구 > 시리얼 모니터의 속도를 소스코드에 맞춰서 "115200" 설정해야 원하는 값을 얻을 수 있다.
 
 ![image](https://github.com/user-attachments/assets/67759c55-2662-439b-b206-67b49f71a661)
 
@@ -104,14 +105,14 @@ void loop() {
 
 ![image](https://github.com/user-attachments/assets/a399ae4b-e69e-4f12-b98e-8e75baeabb93)
 
-* ✅ ESP32와 브라우저(PC 또는 휴대폰)가 같은 Wi-Fi에 연결되어 있어야 한다.
+* 🔧 ESP32와 브라우저(PC 또는 휴대폰)가 같은 Wi-Fi에 연결되어 있어야 한다.
 
 ### 예시 상황:
 * ESP32는 thismovie라는 핫스팟에 연결됨
 * 그런데 PC는 집 와이파이에 연결되어 있음
 -> 이러면 IP 주소가 다르기 때문에 통신 안 됨
 
-### 🔍 해결 방법:
+### 🔧 해결 방법:
 * PC나 휴대폰도 thismovie에 연결되어 있어야 함
 * ESP32와 같은 네트워크(같은 공유기, 같은 핫스팟) 에 있어야 접속 가능
 
@@ -123,7 +124,7 @@ void loop() {
 
 ***
 
-## LED 제어 웹 서버 실습
+## 📲 LED 제어 웹 서버 실습
 * 라이브러리 매니저 검색창에 "ESPAsyncWebserver" 입력 후 "ESPAsyncWebSrv by dvarrel" 설치
 ![image](https://github.com/user-attachments/assets/3e442072-3eb4-49f9-adcb-6ca6d2ab296d)
 
@@ -225,7 +226,7 @@ void loop() {
 <meta charset="UTF-8">
 ```
 
-* 다음 코드는 수정된 부분이다.
+* 🔧다음 코드는 수정된 부분이다.
 
 ```cpp
 client.println("HTTP/1.1 200 OK");
@@ -243,6 +244,6 @@ client.println("<h1>파란 불 켜기</h1>");
 
 ***
 
-이제 브라우저에서 한글이 깔끔하게 제대로 출력 된다.
+✨ 이제 브라우저에서 한글이 깔끔하게 제대로 출력 된다.
 
 https://github.com/user-attachments/assets/cff2e4f9-0ba9-4732-9552-bdea39c12979
