@@ -1,4 +1,4 @@
-# 6주차 - ESP32 Web Server 실습1
+# 6주차 - ESP32 Web Server 실습 1
  
 ***
 
