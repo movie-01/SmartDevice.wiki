@@ -182,7 +182,7 @@ void loop() {
 
 ![image](https://github.com/user-attachments/assets/dac40bd3-3abc-433a-b45f-5a39cbab009f)
 
-### 오류 발생 원인
+### 🔍 오류 발생 원인
 > 이 오류는 ESPAsyncWebServer 라이브러리가 최신 ESP32 보드 패키지 버전과 호환되지 않아서 발생하는 문제다. 특히 ESP32의 최신 mbedtls 라이브러리에서 mbedtls_md5_starts_ret, mbedtls_md5_update_ret, mbedtls_md5_finish_ret 함수들이 제거되었거나 이름이 바뀌었기 때문이.
 
 ### 🔧 1. 해결책은 본인의 파일 탐색기(Win + E)를 킨 다음 아래와 같은 경로로 들어간다.
@@ -193,7 +193,7 @@ C:\Users\home\Documents\Arduino\libraries\ESPAsyncWebServer\src\
 
 ### 🔧 2. WebAuthentication.cpp 파일을 메모장이나 VS Code로 연다.
 
-### 🔧 3. 아래 사진과 같은 부분이 들어있는 코드 소스를 찾는다.((Ctrl + F) 찾기 단축키 활용)
+### 🔧 3. 아래 사진과 같은 부분이 들어있는 코드 소스를 찾는다.((Ctrl + F) 활용)
 
 ![image](https://github.com/user-attachments/assets/88d5e4e6-6e4d-472f-a9b0-6ddc8ccf9c34)
 
