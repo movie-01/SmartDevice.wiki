@@ -422,8 +422,8 @@ void loop(){
 
 ### Ngrok 다운로드
 
-* 1. 본인에게 맞는 운영체제로 설정한다.
-* 2. 다운로드 버튼 클릭 및 설치
+1. 본인에게 맞는 운영체제로 설정한다.
+2. 다운로드 버튼 클릭 및 설치
 
 ![image](https://github.com/user-attachments/assets/bf1a7eaa-7d1f-4c3c-92a1-73ba20c0872a)
 
@@ -443,7 +443,7 @@ ngrok config add-authtoken <인증키>
 ngrok http <IP주소>
 ```
 
-* 이런 화면이 나타나면 성공이다
+* 이런 화면이 나타나면 성공이다.
 * 주소를 복사해서 다른 사람에게 웹 서버를 공유해보자.
 ![image](https://github.com/user-attachments/assets/3526b0ec-0748-4f04-8b95-704741d3ba91)
 
