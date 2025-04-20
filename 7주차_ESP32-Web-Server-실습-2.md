@@ -230,8 +230,8 @@ Flask 프레임워크를 이용하여 측정된 온습도 데이터를 웹 페�
 #include <DHT.h>
 
 // 실습 환경의 WIFI아이디와 비밀번호로 수정하세요.
-const char* ssid = "KT_GiGA_0B4B";
-const char* password = "xd7bze6905";
+const char* ssid = "와이파이_아이디";
+const char* password = "와이파이_비밀번호";
 
 #define DHTPIN 18     // DHT 센서에 연결된 디지털 핀
 
