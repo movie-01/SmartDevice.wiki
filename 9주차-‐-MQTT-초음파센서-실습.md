@@ -240,11 +240,40 @@ float readUltrasonicSensor() {
 * 하지만 ultra 탭이 안 나오는 경우가 생긴다.
 ![image](https://github.com/user-attachments/assets/7ba1fe9a-98fb-45d1-9e74-0abad458a137)
 
+* 이후 advance에 들어가서 본인 아이디와 경로 설정 했으나 안 됐다.
+
 ***
 
 ## 🔔 능동 부저 (Active Buzzer)
-> **능동 부저(Active Buzzer)**는 내부에 발진 회로가 내장된 전자 부품이야.
+> **능동 부저(Active Buzzer)**는 내부에 발진 회로가 내장된 전자 부품이다.
 > 별도로 주파수 신호를 인가하지 않아도 단순한 HIGH/LOW 전압으로 작동 가능함.
+
+### 준비물
+  * ESP32
+  * ESP32 확장 쉴드
+  * 능동 부저
+
+![image](https://github.com/user-attachments/assets/5fe94a0b-7664-4062-9b3c-49a4fb8b2a2e)
+
+***
+
+## 코드 작성
+```cpp
+const int buzzerPin = 2; //led 핀 번호 설절
+ 
+void setup (){
+  pinMode (buzzerPin,OUTPUT );//buzzerPin 을 출력으로 설정
+}
+ 
+void loop (){
+  digitalWrite (buzzerPin, HIGH ); //buzzerPin 에 HIGH 값 쓰기
+  delay (500 ); // 0.5 초 기다리기
+  digitalWrite (buzzerPin, LOW ); //buzzerPin 에 LOW 값 쓰기
+  delay (1000 ); // 1 초 기다리기
+}
+```
+
+***
 
 ### 🧱 내부 구조 및 원리
 * 내부에 발진 회로가 내장되어 있어 전류만 흐르면 일정 주파수의 소리를 냄
@@ -252,34 +281,19 @@ float readUltrasonicSensor() {
 * DC 전압만 인가해도 작동함
 > 수동 부저는 주파수를 조절해야 하므로 코드 제어가 필요하지만, 능동 부저는 아두이노나 라즈베리파이에서 간단하게 디지털 핀으로 제어 가능
 
-***
+### 결과
 
-⚙️ 회로 구성 예시 (아두이노 기준)
-```cpp
-int buzzerPin = 8;
-
-void setup() {
-  pinMode(buzzerPin, OUTPUT);
-}
-
-void loop() {
-  digitalWrite(buzzerPin, HIGH); // 부저 ON
-  delay(500);
-  digitalWrite(buzzerPin, LOW);  // 부저 OFF
-  delay(500);
-}
-```
+https://github.com/user-attachments/assets/9b17f4c3-5b59-422d-b47c-23d0db376b50
 
 
-
-## 🛠️ 사용 예시
+### 🛠️ 사용 예시
 * 문 열림 알림음
 * 센서 경고 시스템
 * 사용자 피드백 (버튼 입력 등)
 
 ***
 
-## ✅ 장점 vs 수동 부저
+### ✅ 장점 vs 수동 부저
 
 항목 | 능동 부저 | 수동 부저
 -- | -- | --
@@ -289,3 +303,77 @@ void loop() {
 사용 편의성 | 높음 | 낮음
 
 ***
+
+## 능동 부저
+
+![image](https://github.com/user-attachments/assets/fb28bc74-2577-42a3-935b-54a92a7eccd6)
+
+## 코드 작성
+```cpp
+#include <WiFi.h>
+#include <PubSubClient.h>
+
+const char* ssid = "your_wifi";
+const char* password = "your_pw";
+
+const char* mqtt_server = "test.mosquitto.org";
+const int mqttPort = 1883;
+const char* mqttTopic = "user1/esp32/buzzer";
+
+const int buzzerPin = 2;
+
+WiFiClient espClient;
+PubSubClient client(espClient);
+
+void setup() {
+  Serial.begin(115200);
+  
+  pinMode(buzzerPin, OUTPUT); // 부저 핀 설정
+
+  setup_wifi();
+  client.setServer(mqtt_server, mqttPort);
+  client.setCallback(callback);
+}
+
+void setup_wifi() {
+  WiFi.begin(ssid, password);
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  Serial.println("Wi-Fi 연결됨");
+}
+
+void reconnect() {
+  while (!client.connected()) {
+    Serial.print("MQTT 연결 중...");
+    String clientId = "ESP32Client-" + String(random(0xffff), HEX);
+    if (client.connect(clientId.c_str())) {
+      Serial.println("연결 성공");
+      client.subscribe(mqttTopic);  
+    } else {
+      Serial.print("연결 실패, rc=");
+      Serial.print(client.state());
+      Serial.println(" 다시 시도 중...");
+      delay(5000);
+    }
+  }
+}
+
+void callback(char* topic, byte* payload, unsigned int length) {
+  if (strcmp(topic, mqttTopic) == 0) {
+    if (length > 0 && payload[0] == '1') {
+      digitalWrite(buzzerPin, HIGH); // 부저 켜기
+    } else if (length > 0 && payload[0] == '0') {
+      digitalWrite(buzzerPin, LOW);  // 부저 끄기
+    }
+  }
+}
+
+void loop() {
+  if (!client.connected()) {
+    reconnect();
+  }
+  client.loop();  // MQTT 통신 유지
+}
+```
