@@ -124,3 +124,57 @@ void loop() {
 ***
 
 # 실습
+
+## 준비물
+* ESP32 보드
+* ESP32 확장 쉴드
+* 빛 감지 센서
+* Firebase 계정 (구글 아이디 사용)
+
+## 회로 연결
+![image](https://github.com/user-attachments/assets/cd914693-3270-4468-ac04-ee0cc542b8f5)
+
+***
+
+## Firebase 프로젝트 설정
+
+![image](https://github.com/user-attachments/assets/7531918f-ec03-498c-8f58-1dae71629397)
+
+(1) 프로젝트 생성
+* https://console.firebase.google.com/ 접속
+* '프로젝트 시작하기' -> '프로젝트 만들 클릭" -> 프로젝트 이름 설정 -> 기본 설정 완료
+
+***
+
+![image](https://github.com/user-attachments/assets/89bac6a8-8e44-4e3f-8300-b2912b7a703b)
+
+![image](https://github.com/user-attachments/assets/ff461b15-dfa2-440d-ae79-4cba34bba4c3)
+
+![image](https://github.com/user-attachments/assets/e5deb1ac-0b2e-44ff-b41f-bb42d00117d5)
+
+![image](https://github.com/user-attachments/assets/58ffe566-f070-4e2f-82f8-06d266b4c5f1)
+
+(2) Realtime Database 생성
+* 메뉴에서 ‘Build > Realtime Database’ 선택
+* 테스트 모드로 설정
+* 데이터베이스 URL 복사
+
+***
+
+![image](https://github.com/user-attachments/assets/4546addb-4b49-4b5f-add4-8b7951608639)
+
+![image](https://github.com/user-attachments/assets/8b5116eb-bba3-4f4b-b249-f45975a92963)
+
+![image](https://github.com/user-attachments/assets/6ea6c15c-ca0e-442d-b592-1aa016138437)
+
+(3) 인증(Authentication)
+* 익명(Anonymous) 로그인 설정을 활성화
+
+***
+
+![image](https://github.com/user-attachments/assets/f0c07bc9-b29d-4021-976b-5475d59ac6b8)
+
+(4) 웹 API 키 확인
+* 프로젝트 설정 > 일반 탭 > 웹 API 키 복사
+
+## 라이브러리 설치
