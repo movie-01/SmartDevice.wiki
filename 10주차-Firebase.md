@@ -319,6 +319,89 @@ void loop() {
 
 ***
 
+## 코드 수정1 및 결과
+
+```cpp
+#include <WiFi.h>
+#include <Firebase_ESP_Client.h>
+
+#include "addons/TokenHelper.h"  // 필수: 토큰 관리
+#include "addons/RTDBHelper.h"   // 필수: 데이터베이스 에러 핸들링
+
+#define FIREBASE_HOST "your_firebase_host"
+#define FIREBASE_AUTH "your_firebase_auth"
+#define WIFI_SSID "your_wifi_ssid"
+#define WIFI_PASSWORD "your_wifi_password"
+
+// GPIO 핀 설정
+#define LED_PIN 2  // 파란 LED 연결 핀 (기본 내장 LED도 보통 GPIO 2)
+
+// Firebase 객체 선언
+FirebaseData fbdo;
+FirebaseAuth auth;
+FirebaseConfig config;
+
+unsigned long lastCheckTime = 0;
+const unsigned long checkInterval = 2000; // 2초 간격으로 Firebase 확인
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(LED_PIN, OUTPUT);
+  digitalWrite(LED_PIN, LOW);
+
+  WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  Serial.println("\nWiFi 연결 완료");
+
+  config.api_key = API_KEY;
+  config.database_url = DATABASE_URL;
+
+  Firebase.begin(&config, &auth);
+  Firebase.reconnectWiFi(true);
+
+  if (!Firebase.signUp(&config, &auth, "", "")) {
+    Serial.print("익명 로그인 실패: ");
+    Serial.println(fbdo.errorReason());
+  } else {
+    Serial.println("익명 로그인 성공!");
+  }
+}
+
+
+
+void loop() {
+  if (millis() - lastCheckTime > checkInterval) {
+    lastCheckTime = millis();
+
+    // Firebase에서 ledState 값 읽기
+    if (Firebase.RTDB.getInt(&fbdo, "/ledState")) {
+      int ledState = fbdo.intData();
+      Serial.print("ledState: ");
+      Serial.println(ledState);
+
+      if (ledState == 1) {
+        digitalWrite(LED_PIN, HIGH);  // LED 켜기
+      } else {
+        digitalWrite(LED_PIN, LOW);   // LED 끄기
+      }
+    } else {
+      Serial.print("데이터 읽기 실패: ");
+      Serial.println(fbdo.errorReason());
+    }
+  }
+}
+```
+
+https://github.com/user-attachments/assets/a482cf41-c924-40d8-98c0-a13814f0cc45
+
+> https://github.com/Reiji1024/SmartDevice_2501/wiki/Report_0514
+> setupTime() 함수 대신 주석처리된 setupTimeManual()함수 사용하는 방법으로도 해보았지만 해결 되지 않아서 코드를 처음부터 새로 작성하였다.
+
+***
+
 ## 코드 작성2
 ```cpp
 int sensorPin = 34;
