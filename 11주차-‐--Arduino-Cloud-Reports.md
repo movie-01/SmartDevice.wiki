@@ -133,3 +133,6 @@ void onLedStateChange()  {
 ***
 
 ## 결과
+
+https://github.com/user-attachments/assets/7934b4b8-523f-45a7-9eba-d2455db0d20b
+
