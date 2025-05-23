@@ -1,4 +1,4 @@
-# 2주차 - Arduino IDE 및 ESP32 개발환경 설정
+# 02주차 - Arduino IDE 및 ESP32 개발환경 설정
 
 ## 📋개요
 * Arduino IDE 2.0 소개(IDE란?, Arduino IDE란?, Arduino IDE 2.0의 특징)
