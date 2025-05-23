@@ -1,4 +1,4 @@
-# 10주차 Firebase
+# 10주차 - Firebase
 
 ***
 
