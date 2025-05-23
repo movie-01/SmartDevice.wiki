@@ -1,4 +1,4 @@
-# 3주차_참고 - 풀업 저항(Pull‐up Resistor)과 풀다운 저항(Pull‐down Resistor)
+# 03주차_참고 - 풀업 저항(Pull‐up Resistor)과 풀다운 저항(Pull‐down Resistor)
 
 ***
 
