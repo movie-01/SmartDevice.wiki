@@ -185,8 +185,16 @@ aws-dynamodb | DynamoDB 데이터 쓰기/읽기
 ![image](https://github.com/user-attachments/assets/788cb70f-f392-4b95-8083-a4a1bb144b18)
 
 ***
-# function 노드
+# function 노드 1
 
 ![image](https://github.com/user-attachments/assets/5365515b-0b51-4479-8eb8-44fce51a9ff7)
 ![image](https://github.com/user-attachments/assets/24c9cb3b-817c-48f2-8b9b-aa5272748836)
 ![image](https://github.com/user-attachments/assets/d676fd6f-fbeb-4450-8801-aa601c0a131e)
+
+***
+
+# function 노드 2
+
+![image](https://github.com/user-attachments/assets/7820464b-a0ee-446d-9697-e896fed83217)
+![image](https://github.com/user-attachments/assets/33946d4b-cf04-4c78-99f4-08947bfe1343)
+![image](https://github.com/user-attachments/assets/d3b27f80-b595-4f68-a73a-f318a6d7ea64)
