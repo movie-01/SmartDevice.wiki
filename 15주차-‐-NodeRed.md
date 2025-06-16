@@ -74,4 +74,43 @@ Debug 노드는 msg 객체의 내용을 개발자 콘솔 또는 UI 화면에 출
 ```cpp
 msg.payload = msg.payload.toUpperCase();
 return msg;
+```
+* 복수 출력 포트 예시:
+```cpp
+if (msg.payload > 100) {
+    return [msg, null];  // 1번 포트로 출력
+} else {
+    return [null, msg];  // 2번 포트로 출력
+}
+```
 
+***
+
+# ☁️ AWS와 Node-RED 연동
+## 1. AWS 연동 개요
+Node-RED는 AWS IoT Core, Lambda, S3, DynamoDB 등의 서비스와 플로우를 통해 연동할 수 있다. 특히 MQTT 프로토콜을 통해 IoT 디바이스 데이터를 손쉽게 처리할 수 있다.
+
+## 2. 대표적인 AWS 노드 종류
+
+노드 이름 | 설명
+-- | --
+aws-iot-device | AWS IoT Core 연결 (MQTT Publish/Subscribe)
+aws-lambda | Lambda 함수 호출
+aws-s3 | S3 버킷에 파일 업로드/다운로드
+aws-dynamodb | DynamoDB 데이터 쓰기/읽기
+
+## 3. 연동 예시 플로우
+```cpp
+[inject: 센서 데이터] 
+→ [function: JSON 변환] 
+→ [aws-iot-device: Publish] 
+→ AWS IoT Core
+```
+
+## 4. 인증 및 보안
+* IAM 사용자 인증 정보 또는 Cognito 사용
+* AWS IoT 연결 시 Thing 등록, 정책 생성, X.509 인증서 등록 필요
+* Lambda 사용 시 권한 정책 부여 필요
+
+
+***
