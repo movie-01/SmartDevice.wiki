@@ -53,3 +53,25 @@ msg._msgid | 내부 메시지 식별자 (자동 생성)
   "payload": "Hello, world!",
   "topic": "greeting"
 }
+
+***
+
+3️⃣ Debug 노드 (debug)
+Debug 노드는 msg 객체의 내용을 개발자 콘솔 또는 UI 화면에 출력하는 용도로 사용된다.
+* 출력 설정:
+  * 전체 메시지 출력
+  * 특정 속성 (예: msg.payload, msg.topic)만 출력 가능
+* 실습 팁:
+  * 문제 발생 시 해당 지점 앞뒤로 debug 노드를 배치하여 메시지 흐름 추적
+
+***
+
+4️⃣ Function 노드 (function)
+> Function 노드는 JavaScript 코드로 msg 객체를 조작하거나, 조건 분기, 필터링, 계산 등을 수행할 수 있다.
+* 입력: msg 객체
+* 출력: 수정된 msg 객체 또는 여러 메시지 반환 가능
+* 코드 예시:
+```cpp
+msg.payload = msg.payload.toUpperCase();
+return msg;
+
