@@ -35,6 +35,26 @@
 [inject: timestamp] → [function: 데이터 가공] → [debug: 출력]
 ```
 
+# ⚙️ Node-RED 작동 환경
+## ✅ 1. 필수 소프트웨어 및 사양
+
+구성 요소 | 설명
+-- | --
+Node.js | Node.js v16 이상 권장 (v20까지 안정 지원됨)
+npm | Node.js에 포함된 패키지 매니저, 노드 설치 및 플러그인 설치용
+OS | Linux, Windows, macOS, Raspberry Pi 등 대부분의 OS 지원
+메모리 | 최소 256MB (1GB 이상 권장, 특히 Dashboard 사용 시)
+디스크 | 설치 용량은 작지만, 로그 및 플로우 파일 저장 고려 필요
+
+## 💻 2. 개발 환경 기준
+
+환경 요소 | 설정 내용
+-- | --
+IDE | VSCode, WebStorm 등 JS 친화적인 IDE 권장
+실행 방식 | node-red 명령으로 로컬 개발 서버 실행
+접속 주소 | 기본 포트는 http://localhost:1880
+플로우 저장 | ~/.node-red/flows_*.json, 자동 백업 기능 포함
+패키지 추가 | npm install node-red-contrib-xxx 형식으로 추가 가능
 
 ***
 
@@ -53,6 +73,7 @@ msg._msgid | 내부 메시지 식별자 (자동 생성)
   "payload": "Hello, world!",
   "topic": "greeting"
 }
+```
 
 ***
 
