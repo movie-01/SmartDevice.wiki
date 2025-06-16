@@ -8,6 +8,7 @@
 * 메시지 객체와 debug노드
 * function 노드
 * AWS NodeRed
+* 실습
 
 ***
 
@@ -138,3 +139,54 @@ aws-dynamodb | DynamoDB 데이터 쓰기/읽기
 
 ***
 
+# 실습
+
+1. "https://nodejs.org/en/" Node.js 홈페이지에 들어가서 다운로드 및 설치
+![image](https://github.com/user-attachments/assets/942f7fb4-dd9a-4d93-b53e-a10985ea2981)
+
+
+***
+
+2. 윈도우 키 누르고 "cmd" 입력하여 관리자 권한으로 실행
+3. "npm install -g --unsafe-perm node-red" 입력
+4. "node-red" 입력 후 URL 실습 페이지 실행
+
+![image](https://github.com/user-attachments/assets/948a304a-8c50-4b6d-90b3-36599b8594e5)
+
+![image](https://github.com/user-attachments/assets/57bafa46-c7ba-485f-b853-865fd46f017d)
+
+***
+
+# inject 노드
+
+![image](https://github.com/user-attachments/assets/1441812b-49f0-41aa-aba7-7b1f443f254d)
+![image](https://github.com/user-attachments/assets/972e4107-0ab2-49f9-8787-7d7b49c6f35e)
+![image](https://github.com/user-attachments/assets/d07390f1-2fc7-4555-af60-5ab1888d5442)
+
+***
+
+# 메시지 객체 출력
+ 
+![image](https://github.com/user-attachments/assets/adf0524f-2ebf-43c0-b9de-f2bbeba84213)
+![image](https://github.com/user-attachments/assets/b224cb46-26bb-4348-b14d-b8b7a250d6f8)
+![image](https://github.com/user-attachments/assets/11c2d07f-ef11-4525-bc54-4872b1f399cb)
+
+***
+
+# 메시지 객체 속성 출력하기
+![image](https://github.com/user-attachments/assets/0cedf737-f2a8-472d-a0be-852646f57874)
+![image](https://github.com/user-attachments/assets/f5367964-f893-4455-9fe2-a2022b4902c3)
+![image](https://github.com/user-attachments/assets/89e5ad3b-5faa-439e-8b76-8f50d277afdb)
+![image](https://github.com/user-attachments/assets/d3e2ba78-3020-409e-a54e-2d5a6325396d)
+
+***
+
+# debug 노드 비활성화
+![image](https://github.com/user-attachments/assets/788cb70f-f392-4b95-8083-a4a1bb144b18)
+
+***
+# function 노드
+
+![image](https://github.com/user-attachments/assets/5365515b-0b51-4479-8eb8-44fce51a9ff7)
+![image](https://github.com/user-attachments/assets/24c9cb3b-817c-48f2-8b9b-aa5272748836)
+![image](https://github.com/user-attachments/assets/d676fd6f-fbeb-4450-8801-aa601c0a131e)
